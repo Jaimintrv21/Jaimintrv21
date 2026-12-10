@@ -5,13 +5,13 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jaimintrv21" alt="jaimintrv21" /></a> </p>
 
-- 🔭 I’m currently working on **Deep-fake detection system**
+- 🔭 I’m currently working on **Argon Browser**
 
 - 🌱 I’m currently learning **back-end,DSA**
 
 - 👯 I’m looking to collaborate on **fullstack,AL/Ml**
 
-- 🤝 I’m looking for help with **Deep-fake dectection system**
+- 🤝 I’m looking for help with **Argon**
 
 - 📫 How to reach me **jaimintrv21@gmail.com**
 
