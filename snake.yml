@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    paths: [".github/workflows/snake.yml"]
 
 permissions:
   contents: write
@@ -14,16 +15,16 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            snake-web-dark.svg?color_snake=%23e62429&color_dots=%23161b22,%231b3a6b,%232453a8,%233b82f6,%2393c5fd&color_dot_border=%230d1033
+            snake-web-light.svg?color_snake=%23e62429&color_dots=%23ebedf0,%23bfdbfe,%2393c5fd,%233b82f6,%231d4ed8&color_dot_border=%23ffffff
 
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
+      - uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          commit_message: "chore: update web-slinging snake"
+          file_pattern: "snake-web-*.svg"
