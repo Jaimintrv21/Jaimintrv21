@@ -115,9 +115,9 @@ const jaimin = {
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./snake-web-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./snake-web-light.svg" />
-  <img alt="Web-slinging snake eating contributions" src="./snake-web-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="snake-web-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="snake-web-light.svg" />
+  <img alt="Web-slinging snake eating contributions" src="snake-web-dark.svg" />
 </picture>
 
 </div>
