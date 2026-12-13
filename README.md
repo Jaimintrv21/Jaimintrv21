@@ -1,40 +1,141 @@
-<h1 align="center">Hi 👋, I'm Jaimin Trivedi</h1>
-<h3 align="center">Building Tomorrow: Exploring the Cutting Edge of Computer Science</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jaimintrv21&label=Profile%20views&color=0e75b6&style=flat" alt="jaimintrv21" /> </p>
+<img src="./assets/hero.svg" alt="Jaimin - ISRO-SAC Research Intern" width="100%"/>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jaimintrv21" alt="jaimintrv21" /></a> </p>
+<a href="https://github.com/Jaimintrv21">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00F5FF&center=true&vCenter=true&width=760&lines=Building+offline+LLM+platforms+for+ISRO+%F0%9F%9B%B0%EF%B8%8F;SIH+2024+National+Winner+%F0%9F%8F%86;4x+Microsoft+Azure+Certified+%E2%98%81%EF%B8%8F;Founder+of+a+300%2B+member+tech+community+%F0%9F%9A%80;Currently+shipping%3A+Argon+Browser+%F0%9F%8C%90" alt="Typing SVG" />
+</a>
 
-- 🔭 I’m currently working on **Argon Browser**
+<br/>
 
-- 🌱 I’m currently learning **back-end,DSA**
+![Profile Views](https://komarev.com/ghpvc/?username=Jaimintrv21&label=VISITORS&color=ff2e97&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/Jaimintrv21?style=for-the-badge&logo=github&color=a855f7&labelColor=0d1033)
+![Stars](https://img.shields.io/github/stars/Jaimintrv21?style=for-the-badge&logo=starship&color=00f5ff&labelColor=0d1033)
 
-- 👯 I’m looking to collaborate on **fullstack,AL/Ml**
+<a href="https://www.linkedin.com/in/jaimin-trivedi-b183812b4"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:jaimintrv21@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://twitter.com/jaimintriv18404"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
+<a href="https://buymeacoffee.com/jaimintrv"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"/></a>
 
-- 🤝 I’m looking for help with **Argon**
+</div>
 
-- 📫 How to reach me **jaimintrv21@gmail.com**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header" width="100%"/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@jaimintriv18404" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@jaimintriv18404" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/www.linkedin.com/in/jaimin-trivedi-b183812b4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/jaimin-trivedi-b183812b4" height="30" width="40" /></a>
-<a href="https://discord.gg/jaimintrivedi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="jaimintrivedi" height="30" width="40" /></a>
-</p>
+## `> whoami`
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+```ts
+const jaimin = {
+  role:       "Research Intern @ ISRO Space Applications Centre (SAC)",
+  education:  "B.E. Computer Science Engineering · SAL Institute of Technology, Ahmedabad",
+  cgpa:       9.0,
+  base:       "Ahmedabad, Gujarat 🇮🇳",
+  shipped:    ["KRUTRIM", "ANVIKSHA", "CSL Portal"],   // all in production at ISRO-SAC
+  achievements: [
+    "🏆 SIH 2024 National Winner (ISRO problem statement)",
+    "☁️ AZ-900 · AZ-104 · AZ-204 · AZ-500",
+    "👥 Founded a 300+ member campus tech community",
+  ],
+  currentlyBuilding: "Argon Browser",
+  lookingFor:        ["full-stack + AI/ML collabs", "help with Argon"],
+};
+```
 
-<h3 align="left">Support:</h3>
-<p><a href="Jaimintrv21/Jaimintrv21"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://buymeacoffee.com/jaimintrv" /></a></p><br><br>
+## 🛰️ Flagship Work
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jaimintrv21&show_icons=true&locale=en&layout=compact" alt="jaimintrv21" /></p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jaimintrv21&show_icons=true&locale=en" alt="jaimintrv21" /></p>
+### 🧠 KRUTRIM
+**Fully offline, multi-GPU LLM platform** hosted on ISRO-SAC's intranet. Private AI chat over internal documents with zero cloud dependency.
+
+`Python` `LLMs` `RAG` `Multi-GPU` `Offline`
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 ANVIKSHA
+**Engineering cost analytics platform** with a custom cost engine and a V3 interface used inside SAC.
+
+`Analytics` `Cost Engine` `Dashboard` `Production`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌙 Lunar Image Denoising
+**SIH 2024 national winner.** UNet CNN that cleans noisy lunar imagery for an ISRO problem statement.
+
+`UNet` `CNN` `Computer Vision` `PyTorch`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Argon Browser
+**Currently building.** A full UI/UX redesign with a sidebar, Liquid Glass / Translucent / Solid materials and a custom design system.
+
+`JavaScript` `Design System` `Glassmorphism`
+
+</td>
+</tr>
+</table>
+
+## 📌 Pinned Repos
+
+<div align="center">
+
+<a href="https://github.com/Jaimintrv21/Krutrim"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Jaimintrv21&repo=Krutrim&theme=tokyonight&hide_border=true&border_radius=14"/></a>
+<a href="https://github.com/Jaimintrv21/ARGON_browser"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Jaimintrv21&repo=ARGON_browser&theme=tokyonight&hide_border=true&border_radius=14"/></a>
+<a href="https://github.com/Jaimintrv21/Aarogya"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Jaimintrv21&repo=Aarogya&theme=tokyonight&hide_border=true&border_radius=14"/></a>
+<a href="https://github.com/Jaimintrv21/Geo_site_analyzer-"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Jaimintrv21&repo=Geo_site_analyzer-&theme=tokyonight&hide_border=true&border_radius=14"/></a>
+
+</div>
+
+## ⚡ Tech Arsenal
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp,react,nextjs,nodejs,flutter,tailwind,fastapi&perline=12" /><br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,mongodb,mysql,postgres,docker,git,linux,gcp,azure,arduino&perline=12" />
+
+</div>
+
+## 📈 Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Jaimintrv21&show_icons=true&theme=tokyonight&hide_border=true&border_radius=14&count_private=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaimintrv21&layout=compact&theme=tokyonight&hide_border=true&border_radius=14"/>
+
+<img src="https://streak-stats.demolab.com?user=Jaimintrv21&theme=tokyonight&hide_border=true&border_radius=14" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=Jaimintrv21&theme=onedark&no-frame=true&no-bg=true&row=1&column=7" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jaimintrv21&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" width="100%"/>
+
+</div>
+
+## 🐍 Snake Eats My Contributions
+
+<div align="center">
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditya0155/aditya0155/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aditya0155/aditya0155/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Jaimintrv21/Jaimintrv21/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jaimintrv21/Jaimintrv21/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jaimintrv21/Jaimintrv21/output/github-snake.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/Jaimintrv21/Jaimintrv21/output/github-snake.svg" />
 </picture>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jaimintrv21&" alt="jaimintrv21" /></p>
+</div>
+
+## 🤝 Let's Build Something
+
+I'm open to **full-stack** and **AI/ML** collaborations, and I'd love help with **Argon Browser**. Slow to reply sometimes, but I always do.
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1500&color=A855F7&center=true&vCenter=true&width=600&lines=%22Building+Tomorrow%3A+Exploring+the+Cutting+Edge+of+CS%22" alt="tagline"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=140&section=footer&animation=twinkling" width="100%"/>
+
+</div>
