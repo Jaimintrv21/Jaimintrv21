@@ -64,8 +64,8 @@ const jaimin = {
 <tr>
 <td width="50%" valign="top">
 
-### 🌙 Lunar Image Denoising
-**SIH 2024 national winner.** UNet CNN that cleans noisy lunar imagery for an ISRO problem statement.
+###  🧭GeoFI
+**TIC-TAC-TOE 2026 .** GeoSpatial Site Readiness Analyzer.
 
 `UNet` `CNN` `Computer Vision` `PyTorch`
 
