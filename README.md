@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Jaimin - Ex-ISRO-SAC Research Intern" width="100%"/>
+<img src="/hero.svg" alt="Jaimin - Ex-ISRO-SAC Research Intern" width="100%"/>
 
 <a href="https://github.com/Jaimintrv21">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00F5FF&center=true&vCenter=true&width=760&lines=Ex-ISRO-SAC+Intern+%7C+built+offline+LLM+platforms+%F0%9F%9B%B0%EF%B8%8F;SIH+2024+National+Winner+%F0%9F%8F%86;4x+Microsoft+Azure+Certified+%E2%98%81%EF%B8%8F;Founder+of+a+300%2B+member+tech+community+%F0%9F%9A%80;Currently+shipping%3A+Argon+Browser+%F0%9F%8C%90" alt="Typing SVG" />
